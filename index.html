@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mobile Mechanic in Charlotte, NC | Charlotte Mobile Mechanics</title>
+<meta name="description" content="Mobile mechanic for Charlotte and Monroe, NC. We fix your car at home, at work or roadside. Rated 4.6 on Google from 48 reviews. Call (704) 207-4323.">
+<!-- DEMO ONLY: keeps this preview out of Google. REMOVE AT LAUNCH. -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://charlottemobilemechanics.net/">
+<meta name="theme-color" content="#000000">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Charlotte Mobile Mechanics">
+<meta property="og:title" content="Mobile Mechanic in Charlotte, NC | Charlotte Mobile Mechanics">
+<meta property="og:description" content="Car trouble? We come to you: home, work or roadside. Call or text (704) 207-4323.">
+<!-- DEMO ONLY: og:url and og:image point at the demo link so the preview card works when the link is shared. AT LAUNCH change both to https://charlottemobilemechanics.net/ -->
+<meta property="og:url" content="https://revupag.github.io/charlotte-mobile-mechanics-demo/">
+<!-- Share card made from the owner's Google cover image. -->
+<meta property="og:image" content="https://revupag.github.io/charlotte-mobile-mechanics-demo/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="assets/icon-48.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" as="image" href="assets/crew.jpg" fetchpriority="high">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&amp;family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&amp;display=swap" rel="stylesheet">
+
+<script>document.documentElement.className = 'js';</script>
+
+<!-- Rating and hours mirror the Google Business Profile linked in "url" (4.6 from 48 reviews, December 2026). Update them when the numbers change. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Charlotte Mobile Mechanics",
+  "url": "https://charlottemobilemechanics.net/",
+  "telephone": "+17042074323",
+  "image": "https://charlottemobilemechanics.net/assets/og.jpg",
+  "logo": "https://charlottemobilemechanics.net/assets/logo.png",
+  "paymentAccepted": "Credit Card",
+  "areaServed": ["Charlotte, NC", "Monroe, NC", "Mecklenburg County, NC", "Union County, NC"],
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "08:00", "closes": "21:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "08:00", "closes": "18:00" }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.6,
+    "bestRating": 5,
+    "reviewCount": 48,
+    "url": "https://www.google.com/maps?cid=17140341885822275859",
+    "ratingExplanation": "Google Business Profile rating as of December 2026."
+  }
+}
+</script>
+
+<style>
+/* Palette is taken from the owner's logo: black, chrome white, electric blue. Amber is kept only for warning lights and stars. */
+:root{
+  --ink:#06090E;
+  --panel:#0C1219;
+  --panel-2:#121A24;
+  --line:#1F2A37;
+  --blue:#12B5FF;
+  --blue-hi:#6AD6FF;
+  --blue-deep:#0A5CF0;
+  --grad:linear-gradient(100deg,#3AD2FF,#0A9CFF 48%,#0A5CF0);
+  --band:linear-gradient(100deg,#45D4FF,#12A6FF 55%,#2B84F5);
+  --amber:#FFB020;
+  --text:#EAF0F6;
+  --muted:#9FADBD;
+  --wa:#25D366;
+  --disp:"Barlow Condensed","Arial Narrow",Impact,sans-serif;
+  --body:"Barlow",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --pad:20px;
+  --ease:cubic-bezier(.2,.8,.2,1);
+  --glow-a:drop-shadow(0 0 9px rgba(255,176,32,.6));
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:16px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--text);font:400 1.0625rem/1.55 var(--body);-webkit-font-smoothing:antialiased}
+body:has(dialog[open]){overflow:hidden}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote,fieldset{margin:0}
+ul,ol{padding:0;list-style:none}
+fieldset{padding:0;border:0;min-width:0}
+button,input,textarea{font:inherit}
+:focus-visible{outline:3px solid var(--blue-hi);outline-offset:3px}
+.light :focus-visible,.area :focus-visible,.ticker :focus-visible{outline-color:#000}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:8px;top:-60px;z-index:100;background:var(--blue);color:#000;padding:10px 14px;font-weight:600}
+.skip:focus{top:8px}
+.wrap{max-width:1200px;margin-inline:auto;padding-inline:var(--pad)}
+.sec{padding-block:56px}
+.h2{font:italic 800 clamp(2.5rem,9.4vw,4.6rem)/.92 var(--disp);text-transform:uppercase;letter-spacing:-.005em;text-wrap:balance;color:#fff}
+.lede{max-width:44ch;margin-top:14px;color:var(--muted)}
+.light{background:#EDF1F5;color:#0A0F16}
+.light .h2{color:#0A0F16}
+.light .lede{color:#414B57}
+
+/* Scroll progress (browsers with scroll-driven animations) */
+.prog{display:none}
+@supports (animation-timeline:scroll()){
+  .prog{display:block;position:fixed;inset:0 0 auto 0;height:3px;z-index:60;background:var(--grad);transform-origin:0 50%;animation:prog linear both;animation-timeline:scroll(root)}
+  @keyframes prog{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+}
+
+/* Buttons: chamfered corners, big tap targets */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:58px;padding:0 24px;border:0;cursor:pointer;
+  font:700 1.3rem/1 var(--disp);letter-spacing:.03em;text-transform:uppercase;text-decoration:none;white-space:nowrap;
+  clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);
+  transition:transform .15s ease,filter .15s ease,background-color .15s ease}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.btn:active{transform:none}
+.btn:focus-visible{outline:none;box-shadow:inset 0 0 0 4px currentColor}
+.btn-call{background:linear-gradient(180deg,#45CCFF,#0A9CF5);color:#00121F}
+.btn-wa{background:#fff;color:#0A0F16}
+.btn-dark{background:#000;color:#fff}
+.btn-green{background:var(--wa);color:#04210F}
+.btn-line{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #46566A;clip-path:none}
+.btn-line:hover{box-shadow:inset 0 0 0 2px var(--blue)}
+.btn-line:focus-visible{box-shadow:inset 0 0 0 4px var(--blue-hi)}
+.btn-num{font-weight:600;opacity:.8}
+.ico{width:22px;height:22px;flex:none}
+.ico-wa{color:#1DA851}
+.btn-dark .ico-wa{color:var(--wa)}
+.btn-green .ico-wa{color:#04210F}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta .btn{flex:1 1 100%}
+
+/* Open-now status, from the hours on their Google profile */
+.status{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:.95rem;color:var(--muted);white-space:nowrap}
+.status::before{content:"";width:9px;height:9px;flex:none;border-radius:50%;background:#6B7888}
+.status.is-open{color:#D7F7E3}
+.status.is-open::before{background:#3DFF8B;animation:live 1.8s ease-in-out infinite}
+@keyframes live{50%{box-shadow:0 0 0 5px rgba(61,255,139,.22)}}
+
+/* Demo banner + header. Header is pure black so the logo sits on its own background. */
+.demo{background:#000;color:#7F8B99;font-size:.75rem;line-height:1.3;text-align:center;padding:6px 12px;border-bottom:1px solid var(--line)}
+.head{background:#000;border-bottom:1px solid var(--line)}
+.head-in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.logo{flex:none}
+.logo img{width:66px;height:66px}
+.logo img,.foot-logo{clip-path:inset(0 0 1.5% 0)}
+.nav,.head .status{display:none}
+.head-call{min-height:46px;padding:0 16px;font-size:1.15rem;clip-path:polygon(9px 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%,0 9px)}
+.hc-num{display:none}
+
+/* Hero: their own job photos, slowly moving */
+.hero{position:relative;isolation:isolate;display:grid;align-items:end;min-height:min(90vh,780px);min-height:min(90svh,780px);padding-block:150px 30px;overflow:hidden;background:#000}
+.hero-pics{position:absolute;inset:0;z-index:-1}
+.hero-clip{position:absolute;inset:0;overflow:hidden}
+.hero-clip img{position:absolute;inset:-24% 0 auto 0;width:100%;height:128%;object-fit:cover;object-position:50% 22%;opacity:0;transition:opacity 1.1s ease;animation:kb 18s ease-in-out infinite alternate}
+.hero-clip img.on{opacity:1}
+.hero-clip::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.3) 0%,rgba(0,0,0,.1) 16%,rgba(0,0,0,.3) 34%,rgba(0,0,0,.9) 62%,#000 100%)}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.14) translateY(-1.5%)}}
+.hero-edge{display:none}
+.hero-in{width:100%;min-width:0}
+.hero h1{font:italic 800 clamp(4.2rem,23vw,10.5rem)/.84 var(--disp);letter-spacing:-.012em;text-transform:uppercase;color:#fff}
+.hero-q{display:block;height:1.1em;margin-bottom:.2em;overflow:hidden;font-size:.38em;line-height:1.1;letter-spacing:.01em;color:var(--blue)}
+.hero-q span{display:block}
+.hero-q .swap{animation:swap .45s var(--ease)}
+@keyframes swap{from{transform:translateY(105%)}to{transform:none}}
+.hero-main{display:block;padding-right:.08em;background:linear-gradient(180deg,#fff 35%,#B5C3D2);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-main::after{content:"";display:block;width:min(74%,440px);height:.07em;margin-top:.14em;background:var(--grad);transform:skewX(-24deg);transform-origin:0 50%;box-shadow:0 0 18px rgba(18,181,255,.7)}
+.hero-sub{max-width:36ch;margin-top:18px;color:#D5DDE6}
+.hero-cta{margin-top:22px}
+.hero-meta{display:flex;flex-wrap:wrap;align-items:center;gap:2px 22px;margin-top:12px}
+.rating{display:inline-flex;align-items:center;gap:10px;min-height:48px;text-decoration:none;font-weight:500}
+.rating:hover .rating-t{text-decoration:underline}
+.rating-n{font:800 1.75rem/1 var(--disp);color:#fff}
+.stars{font-size:1.15rem;line-height:1;letter-spacing:2px;color:transparent;background:linear-gradient(90deg,var(--amber) 92%,#4A5564 92%);-webkit-background-clip:text;background-clip:text}
+.stars::before{content:"★★★★★"}
+.rating-t{color:#D5DDE6}
+/* One load-in moment: question, headline, streak, then the rest */
+.js .hero-main{animation:rise .7s var(--ease) both}
+.js .hero-main::after{animation:streak .7s .35s var(--ease) both}
+.js .hero-sub,.js .hero-cta,.js .hero-meta{animation:fade .6s .5s ease both}
+@keyframes rise{from{transform:translateY(.35em) skewX(-6deg);opacity:0}}
+@keyframes streak{from{transform:skewX(-24deg) scaleX(0)}}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}}
+
+/* Trust ticker */
+.ticker{background:var(--band);color:#00121F;overflow:hidden;font:700 1.25rem/1.1 var(--disp);letter-spacing:.05em;text-transform:uppercase}
+.ticker-track{display:flex;justify-content:center}
+.ticker-group{display:flex;flex-wrap:wrap;justify-content:center;flex:none;max-width:100%}
+.ticker-group li{display:flex;align-items:center;gap:26px;padding:15px 0 15px 26px;white-space:nowrap}
+.ticker-group li::after{content:"";width:9px;height:9px;flex:none;background:#00121F;transform:rotate(45deg)}
+.ticker a{text-decoration:none}
+.ticker a:hover{text-decoration:underline}
+.ticker.run .ticker-track{justify-content:flex-start;width:max-content;animation:tick var(--d,30s) linear infinite}
+.ticker.run .ticker-group{flex-wrap:nowrap;max-width:none}
+.ticker.run:hover .ticker-track,.ticker.run:focus-within .ticker-track{animation-play-state:paused}
+@keyframes tick{to{transform:translateX(calc(-1*var(--w,50%)))}}
+
+/* Services: tap a dashboard light */
+.dash{display:grid;gap:14px;margin-top:28px;padding:14px;background:linear-gradient(180deg,var(--panel-2),var(--panel));border-top:3px solid var(--blue)}
+.lamps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.lamp{display:grid;justify-items:center;align-content:center;gap:7px;min-height:94px;padding:12px 2px 10px;border:1px solid var(--line);background:#070B10;color:var(--muted);cursor:pointer;
+  font:600 .88rem/1.05 var(--disp);letter-spacing:.04em;text-transform:uppercase;text-align:center;transition:border-color .2s,background-color .2s,color .2s}
+.lamp svg{width:38px;height:38px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;color:#4F5D6E;transition:color .2s,filter .2s}
+.lamp:hover{border-color:#3A4A5D}
+.lamp:hover svg{color:#8496AB}
+.lamp[aria-pressed="true"]{border-color:var(--amber);background:#140F04;color:#fff}
+.lamp[aria-pressed="true"] svg{color:var(--amber);filter:var(--glow-a)}
+.js .dash:not(.on) .lamp svg{color:#232C37;filter:none}
+.js .dash.on .lamp svg{animation:bulb .9s linear}
+.js .dash.on .lamp:nth-child(2) svg{animation-delay:.06s}
+.js .dash.on .lamp:nth-child(3) svg{animation-delay:.12s}
+.js .dash.on .lamp:nth-child(4) svg{animation-delay:.18s}
+.js .dash.on .lamp:nth-child(5) svg{animation-delay:.24s}
+.js .dash.on .lamp:nth-child(6) svg{animation-delay:.3s}
+.js .dash.on .lamp:nth-child(7) svg{animation-delay:.36s}
+.js .dash.on .lamp:nth-child(8) svg{animation-delay:.42s}
+@keyframes bulb{20%,60%{color:var(--amber);filter:var(--glow-a)}40%,85%{color:#232C37;filter:none}}
+.read{display:grid;align-content:start;gap:10px;padding:18px 16px;background:#070B10;border-left:3px solid var(--amber)}
+.read h3{font:700 1.9rem/1 var(--disp);text-transform:uppercase;color:#fff;text-wrap:balance}
+.read p{color:var(--muted);min-height:4.65em}
+.read .cta{margin-top:6px}
+.read.tick h3,.read.tick p{animation:fade .35s ease both}
+.more-t{margin-top:30px;font:700 1.35rem/1 var(--disp);letter-spacing:.04em;text-transform:uppercase;color:#fff}
+.more{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.more li{padding:7px 12px;border:1px solid var(--line);color:#C9D4E0;font-size:.95rem;line-height:1.2}
+.after{display:grid;gap:18px;margin-top:32px;padding-top:26px;border-top:1px solid var(--line)}
+.after-t{font:700 1.9rem/1 var(--disp);text-transform:uppercase;color:#fff;text-wrap:balance}
+
+/* Why mobile + the route */
+.how{background:var(--panel)}
+.why{display:grid;gap:30px}
+.cross{display:grid;gap:8px;margin-top:22px;font:italic 800 clamp(2.7rem,12.5vw,4.6rem)/.95 var(--disp);text-transform:uppercase}
+.x{position:relative;display:inline-block;color:#5D6B7C}
+.x::after{content:"";position:absolute;left:-3%;right:-3%;top:60%;height:.12em;background:var(--grad);transform:rotate(-2deg);transform-origin:left center;transition:transform .5s var(--ease)}
+.js .cross:not(.on) .x::after{transform:rotate(-2deg) scaleX(0)}
+.cross li:nth-child(2) .x::after{transition-delay:.25s}
+.keep{display:inline-block;background:var(--grad);color:#00121F;padding:.04em .2em 0 .14em;margin:6px 0 2px -.14em;transition:clip-path .55s .5s var(--ease);clip-path:inset(0)}
+.js .cross:not(.on) .keep{clip-path:inset(0 100% 0 0)}
+.why-pic img{width:100%;aspect-ratio:16/11;object-fit:cover;object-position:50% 40%}
+.route{position:relative;display:grid;gap:26px;margin-top:44px;padding-left:46px;counter-reset:s}
+.route::before,.route::after{content:"";position:absolute;left:13px;top:4px;bottom:4px;width:4px}
+.route::before{background:repeating-linear-gradient(180deg,#2A3747 0 12px,transparent 12px 22px)}
+.route::after{background:linear-gradient(180deg,#3AD2FF,#0A5CF0);transform-origin:50% 0;transition:transform 2.3s linear;box-shadow:0 0 14px rgba(18,181,255,.6)}
+.js .route:not(.on)::after{transform:scaleY(0)}
+.route li{position:relative;counter-increment:s;transition:opacity .5s ease,transform .5s var(--ease);transition-delay:calc(var(--i)*1.05s)}
+.route li:nth-child(1){--i:0}.route li:nth-child(2){--i:1}.route li:nth-child(3){--i:2}
+.route li::before{content:counter(s);position:absolute;left:-46px;top:-2px;z-index:1;display:grid;place-items:center;width:30px;height:30px;background:var(--blue);color:#00121F;font:800 1.15rem/1 var(--disp);box-shadow:0 0 0 5px rgba(18,181,255,.2);transition:background-color .3s,color .3s,box-shadow .3s;transition-delay:inherit}
+.js .route:not(.on) li{opacity:.35;transform:translateY(8px)}
+.js .route:not(.on) li::before{background:#1B2531;color:#7F8B99;box-shadow:none}
+.route h3{font:700 1.75rem/1 var(--disp);text-transform:uppercase;color:#fff}
+.route p{margin-top:6px;color:var(--muted);max-width:34ch}
+
+/* Real job photos: a strip that keeps moving and can be swiped */
+.work .wrap{margin-bottom:26px}
+.reel{display:flex;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.reel::-webkit-scrollbar{display:none}
+.shot{position:relative;flex:none;margin:0 10px 0 0;padding:0;border:0;background:var(--panel);cursor:zoom-in;overflow:hidden}
+.shot img{height:290px;width:auto;max-width:none;transition:transform .5s var(--ease)}
+.shot:hover img{transform:scale(1.05)}
+.shot span{position:absolute;left:0;right:0;bottom:0;padding:34px 12px 10px;background:linear-gradient(0deg,rgba(0,0,0,.88),transparent);color:#fff;font-size:.92rem;font-weight:500;line-height:1.25;text-align:left}
+.shot:focus-visible{outline-offset:-4px}
+dialog{max-width:min(94vw,860px);padding:0;border:0;background:transparent;color:#fff}
+dialog::backdrop{background:rgba(0,0,0,.9)}
+.lb-img{max-height:78vh;width:auto;max-width:100%;margin-inline:auto}
+.lb-bar{display:flex;align-items:center;gap:10px;padding-top:12px}
+.lb-bar p{flex:1;font-weight:500}
+.lb-b{flex:none;width:48px;height:48px;border:0;background:#fff;color:#000;font:800 1.5rem/1 var(--disp);cursor:pointer}
+
+/* Reviews */
+.rev{display:grid;gap:8px}
+.rev-n{font:italic 800 clamp(8rem,42vw,15rem)/.78 var(--disp);letter-spacing:-.03em;padding-right:.06em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
+.rev .stars{display:inline-block;font-size:1.9rem;letter-spacing:5px;margin-top:20px}
+.rev .h2{font-size:clamp(2.2rem,8vw,3.75rem);margin-top:10px}
+.rev-sub{margin-top:12px;font-size:1.15rem;color:#D5DDE6}
+.meter{height:10px;margin-top:18px;background:#1B2531;overflow:hidden}
+.meter i{display:block;height:100%;width:89.6%;background:var(--amber);transform-origin:0 50%;transition:transform 1.3s .2s var(--ease)}
+.js .rev:not(.on) .meter i{transform:scaleX(0)}
+.meter-t{margin-top:8px;font-weight:500;color:#fff}
+.said{margin-top:24px;padding:4px 0 4px 16px;border-left:3px solid var(--blue)}
+.said p{font:italic 700 1.65rem/1.15 var(--disp);color:#fff;text-wrap:balance}
+.said footer{margin-top:8px;color:var(--muted);font-size:.92rem}
+.topics{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.topics li{display:inline-flex;align-items:center;gap:8px;padding:7px 8px 7px 12px;background:var(--panel-2);font-weight:500;font-size:.98rem;line-height:1.2;transition:opacity .4s ease,transform .4s var(--ease);transition-delay:calc(var(--n)*.06s + .3s)}
+.topics b{min-width:24px;padding:2px 6px;background:var(--blue);color:#00121F;font:700 1rem/1.2 var(--disp);text-align:center}
+.js .rev:not(.on) .topics li{opacity:0;transform:translateY(10px)}
+.rev-note{margin-top:12px;color:var(--muted);font-size:.9rem}
+.rev .cta{margin-top:22px}
+
+/* Service area + hours */
+.area{background:var(--band);color:#00121F;padding-block:52px}
+.area-in{display:grid;gap:30px}
+.area-h{font:italic 800 clamp(3.2rem,15vw,8.5rem)/.84 var(--disp);letter-spacing:-.012em;text-transform:uppercase}
+.area-h span{display:block;font-size:.4em;line-height:1.15;letter-spacing:.01em}
+.area-p{max-width:36ch;margin:16px 0 22px;font-weight:500}
+.hours{display:grid;gap:12px;align-content:start;padding:22px 20px;background:#000;color:var(--text)}
+.hours h3{font:700 1.7rem/1 var(--disp);text-transform:uppercase;color:#fff}
+.hours dl{display:grid;gap:8px}
+.hours dl div{display:flex;justify-content:space-between;gap:16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.hours dd{font-weight:600;color:#fff;white-space:nowrap}
+.hours-p{color:var(--muted);font-size:.95rem}
+
+/* Quote form with a live preview of the message */
+.quote{display:grid;gap:22px;margin-top:26px}
+.fields{display:grid;gap:16px}
+.f label,.f legend{display:block;margin-bottom:6px;padding:0;font-weight:600;font-size:.98rem}
+.f label span,.f legend span{font-weight:400;color:#55606D}
+.f input[type=text],.f input[type=tel],.f textarea{display:block;width:100%;padding:14px;border:2px solid #BFC8D2;border-radius:0;background:#fff;color:#0A0F16;font-size:1.0625rem;line-height:1.3}
+.f textarea{min-height:88px;resize:vertical}
+.f input::placeholder,.f textarea::placeholder{color:#6B7683}
+.f input[type=text]:focus,.f input[type=tel]:focus,.f textarea:focus{border-color:#0A0F16;outline:3px solid var(--blue);outline-offset:0}
+.f [aria-invalid="true"]{border-color:#B3261E}
+.err{margin-top:6px;color:#B3261E;font-size:.92rem;font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;margin:0;font-weight:500;cursor:pointer}
+.chips input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.chips span{display:block;padding:9px 13px;border:2px solid #BFC8D2;background:#fff;color:#0A0F16;font-weight:500;line-height:1.2;transition:background-color .15s,border-color .15s,color .15s}
+.chips input:checked + span{background:#0A0F16;border-color:#0A0F16;color:#fff}
+.chips input:focus-visible + span{outline:3px solid var(--blue);outline-offset:2px}
+.geo{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:8px;padding:0 14px 0 10px;border:2px solid #0A0F16;background:transparent;color:#0A0F16;font-weight:600;cursor:pointer}
+.geo svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.geo[aria-pressed="true"]{background:#0A0F16;color:#fff}
+.geo-msg{margin-top:6px;font-size:.92rem;color:#414B57;min-height:1.4em}
+.prev{align-self:start;padding:14px 14px 16px;background:#0B141A;color:#E9EDEF}
+.prev-head{display:flex;align-items:center;gap:12px;padding-bottom:12px;border-bottom:1px solid #1F2C33}
+.prev-head img{width:42px;height:42px;border-radius:50%}
+.prev-head b{display:block;font-weight:600;line-height:1.2}
+.prev .status{font-size:.85rem}
+.bubble{position:relative;width:fit-content;max-width:92%;margin:16px 4px 0 auto;padding:9px 12px 10px;background:#005C4B;border-radius:10px 0 10px 10px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.98rem;line-height:1.4}
+.bubble::after{content:"";position:absolute;right:-8px;top:0;border:8px solid transparent;border-top-color:#005C4B;border-left-width:0}
+.bubble.tick{animation:pop .25s ease}
+@keyframes pop{from{transform:scale(.97);opacity:.6}}
+.prev-note{margin-top:14px;color:#8696A0;font-size:.88rem}
+.send{display:grid;gap:12px}
+.sms{display:none}
+@media (pointer:coarse){.sms{display:inline-flex}}
+.form-ok{padding:14px 16px;background:#fff;border-left:4px solid #1DA851;font-weight:500}
+.or-call{justify-self:start;padding-block:10px;font-weight:600}
+
+/* Footer */
+.foot{background:#000;border-top:1px solid var(--line);padding:44px 0 calc(96px + env(safe-area-inset-bottom))}
+.foot-in{display:grid;gap:30px}
+.foot-logo{width:132px;height:132px;margin-left:-6px}
+.foot-about p{margin-top:6px;color:var(--muted);max-width:32ch}
+.foot-tel{display:inline-block;margin-top:6px;padding-block:8px;font:800 2.1rem/1 var(--disp);color:#fff;text-decoration:none}
+.foot-tel:hover{color:var(--blue)}
+.foot-nav{display:grid;grid-template-columns:1fr 1fr;gap:2px 20px;align-content:start}
+.foot-nav a{padding-block:9px;color:var(--text);text-decoration:none}
+.foot-nav a:hover{color:var(--blue)}
+.copy{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);color:#7F8B99;font-size:.88rem}
+
+/* Sticky call / WhatsApp bar (mobile). The WhatsApp side follows the section on screen. */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;background:#000;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -6px 18px rgba(0,0,0,.5)}
+.bar a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:62px;font:700 1.3rem/1 var(--disp);letter-spacing:.03em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.bar a:focus-visible{outline:none;box-shadow:inset 0 0 0 4px #000}
+.bar-call{background:linear-gradient(180deg,#45CCFF,#0A9CF5);color:#00121F}
+.bar-wa{background:#fff;color:#0A0F16;overflow:hidden}
+.bar-wa span{display:inline-block}
+.bar-wa span.swap{animation:swap .4s var(--ease)}
+.js .bar{transform:translateY(110%);visibility:hidden;transition:transform .25s ease,visibility 0s .25s}
+.js .bar.show{transform:none;visibility:visible;transition:transform .25s ease}
+body:has(.quote input:focus,.quote textarea:focus) .bar{display:none}
+
+/* Floating WhatsApp pill (desktop): opens with a line that fits the section */
+.fab{display:none}
+@property --r{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes orbit{to{--r:360deg}}
+@keyframes ping{from{transform:scale(1);opacity:.6}to{transform:scale(1.9);opacity:0}}
+@keyframes wag{0%,74%,100%{transform:none}78%{transform:rotate(-18deg) scale(1.12)}82%{transform:rotate(15deg) scale(1.12)}86%{transform:rotate(-10deg) scale(1.06)}90%{transform:rotate(6deg)}}
+@keyframes dot{0%,60%,100%{transform:none}30%{transform:translateY(-5px)}}
+@keyframes line{from{transform:translateY(100%);opacity:0}}
+
+@media (max-width:359px){
+  .btn{gap:8px;padding:0 14px;font-size:1.12rem}
+  .logo img{width:58px;height:58px}
+  .bar a{font-size:1.1rem;gap:7px}
+  .lamp{font-size:.78rem}
+  .lamp svg{width:32px;height:32px}
+}
+@media (max-width:899px){
+  .foot .cta,.after .btn-call{display:none}
+}
+@media (min-width:560px){
+  .cta .btn{flex:0 0 auto}
+  .fields{grid-template-columns:1fr 1fr}
+  .fields .wide{grid-column:1/-1}
+  .send .btn{justify-self:start}
+  .lamp{font-size:1rem;min-height:110px;padding-top:16px}
+  .lamp svg{width:46px;height:46px}
+  .shot img{height:340px}
+}
+@media (min-width:900px){
+  :root{--pad:40px}
+  html{scroll-padding-top:112px}
+  .sec{padding-block:100px}
+  .head{position:sticky;top:0;z-index:40}
+  .head-in{min-height:98px}
+  .logo img{width:92px;height:92px}
+  .nav{display:flex;gap:28px;margin-left:auto}
+  .nav a{padding-block:10px;text-decoration:none;font-weight:500}
+  .nav a:hover{color:var(--blue)}
+  .hc-num{display:inline}
+  .hc-short{display:none}
+  .hero{padding-top:110px}
+  .hero h1{font-size:min(10.5rem,13vw)}
+  .hero-sub{font-size:1.2rem}
+  .ticker{font-size:1.4rem}
+  .dash{grid-template-columns:1.15fr .85fr;gap:18px;padding:18px}
+  .lamps{gap:10px}
+  .read{padding:26px 24px}
+  .read h3{font-size:2.5rem}
+  .read .cta .btn{flex:1 1 100%}
+  .after{grid-template-columns:1fr auto;align-items:center}
+  .after-t{font-size:2.4rem}
+  .why{grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+  .why-pic img{aspect-ratio:1/1;clip-path:polygon(14% 0,100% 0,100% 100%,0 100%)}
+  .route{grid-template-columns:repeat(3,1fr);gap:40px;margin-top:72px;padding:52px 0 0}
+  .route::before,.route::after{left:0;right:0;top:13px;bottom:auto;width:auto;height:4px}
+  .route::before{background:repeating-linear-gradient(90deg,#2A3747 0 14px,transparent 14px 26px)}
+  .route::after{background:var(--grad);transform-origin:0 50%}
+  .js .route:not(.on)::after{transform:scaleX(0)}
+  .route li::before{left:0;top:-52px}
+  .work .wrap{margin-bottom:40px}
+  .shot img{height:400px}
+  .rev{grid-template-columns:auto 1fr;gap:72px;align-items:start}
+  .rev .stars{margin-top:0}
+  .area{padding-block:84px}
+  .area-in{grid-template-columns:1.4fr .6fr;gap:56px;align-items:center}
+  .quote{grid-template-columns:1.15fr .85fr;grid-template-areas:"fields prev" "send prev";gap:26px 56px}
+  .fields{grid-area:fields}.send{grid-area:send}
+  .prev{grid-area:prev;position:sticky;top:124px;padding:18px 18px 20px}
+  .foot{padding-bottom:44px}
+  .foot-in{grid-template-columns:1.3fr .7fr auto;align-items:start}
+  .foot-nav{grid-template-columns:1fr}
+  .foot .cta{flex-direction:column}
+  .bar{display:none}
+
+  .fab{--d:66px;position:fixed;right:28px;bottom:28px;z-index:70;display:flex;align-items:center;border-radius:999px;background:linear-gradient(100deg,#04101C,#07263F 70%);color:#fff;text-decoration:none;box-shadow:0 18px 40px -10px rgba(0,0,0,.8);transform:translateY(140px) scale(.5);visibility:hidden;transition:transform .6s cubic-bezier(.3,1.5,.5,1),visibility .6s}
+  .fab.on{transform:none;visibility:visible}
+  .fab:focus-visible{outline:3px solid #fff;outline-offset:5px}
+  .fab::before{content:"";position:absolute;inset:-4px;padding:4px;border-radius:inherit;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);pointer-events:none;background:conic-gradient(from var(--r),#25d366,#6AD6FF 14%,#25d366 28%,#0A5CF0 52%,#25d366 72%,#b9ffd3 84%,#25d366);animation:orbit 3.2s linear infinite}
+  .fab::after{content:"";position:absolute;right:0;top:0;z-index:-2;width:var(--d);height:var(--d);border-radius:50%;background:#25d366;animation:ping 2.4s cubic-bezier(.2,.6,.3,1) infinite}
+  .fab.open::after{animation:none;opacity:0}
+  .fab-t{display:grid;grid-template-columns:0fr;transition:grid-template-columns .55s cubic-bezier(.3,1.15,.4,1)}
+  .fab.open .fab-t{grid-template-columns:1fr}
+  .fab-in{display:flex;align-items:center;gap:13px;min-width:0;overflow:hidden;white-space:nowrap;opacity:0;transition:opacity .25s}
+  .fab.open .fab-in{opacity:1;transition-delay:.12s}
+  .fab-av{flex:none;width:48px;height:48px;margin-left:10px;border-radius:50%;box-shadow:0 0 0 2px rgba(106,214,255,.8)}
+  .fab-tx{width:214px;padding-right:12px}
+  .fab-tx small{display:block;font-size:.88rem;line-height:1.2;color:#A9C6DD}
+  .fab-tx b{display:flex;align-items:center;height:26px;overflow:hidden;font-weight:600;font-size:1.12rem;line-height:1.3}
+  .fab-tx b i{width:8px;height:8px;margin-right:6px;border-radius:50%;background:#7fe3a8;animation:dot 1s ease-in-out infinite}
+  .fab-tx b i:nth-child(2){animation-delay:.14s}.fab-tx b i:nth-child(3){animation-delay:.28s}
+  .fab-tx b span{display:block;animation:line .45s var(--ease)}
+  .fab-c{position:relative;flex:none;display:grid;place-items:center;width:var(--d);height:var(--d);border-radius:50%;background:radial-gradient(circle at 32% 24%,#7dffae,#2fe070 34%,#1fc45c 68%,#14a64a);box-shadow:inset 0 -6px 12px rgba(0,70,32,.35),inset 0 2px 3px rgba(255,255,255,.65);transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+  .fab-c svg{width:38px;height:38px;color:#fff;filter:drop-shadow(0 2px 3px rgba(0,70,30,.45));animation:wag 4.6s ease-in-out infinite}
+  .fab:hover .fab-c{transform:scale(1.09) rotate(8deg)}
+}
+@media (min-width:1100px){
+  .head .status{display:inline-flex}
+  .hero-meta .status{display:none}
+  /* Split hero: copy on black, photos behind a diagonal cut like the one in their cover art */
+  .hero{align-items:center;min-height:min(88vh,820px);padding-block:64px}
+  .hero-pics{left:auto;width:48%}
+  .hero-clip{clip-path:polygon(22% 0,100% 0,100% 100%,0 100%)}
+  .hero-clip img{inset:0;height:100%;object-position:50% 30%}
+  .hero-clip::after{background:linear-gradient(90deg,rgba(0,0,0,.5),rgba(0,0,0,0) 45%),linear-gradient(0deg,rgba(0,0,0,.45),rgba(0,0,0,0) 30%)}
+  .hero-edge{display:block;position:absolute;left:0;top:0;width:22%;height:100%;overflow:visible;fill:none;stroke:var(--blue);stroke-width:4;filter:drop-shadow(0 0 10px rgba(18,181,255,.95))}
+  .hero h1{font-size:min(10.5rem,11.5vw)}
+  .hero-in > *{max-width:min(580px,44vw)}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .prog{display:none}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body id="top">
+
+<a class="skip" href="#main">Skip to content</a>
+<div class="prog" aria-hidden="true"></div>
+
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+</svg>
+
+<!-- REMOVE THIS BANNER BEFORE LAUNCH -->
+<p class="demo">Demo website prepared by Rev Up Agency Group</p>
+
+<!-- Logo: the owner's own file from their Google Business Profile, unedited. Ask for the original artwork (it is only 250px wide). -->
+<header class="head">
+  <div class="wrap head-in">
+    <a class="logo" href="#top" aria-label="Charlotte Mobile Mechanics, back to top"><img src="assets/logo.png" width="250" height="250" alt=""></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#work">Our work</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Get a quote</a>
+    </nav>
+    <p class="status" data-open hidden></p>
+    <a class="btn btn-call head-call" href="tel:+17042074323" aria-label="Call (704) 207-4323">
+      <svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>
+      <span class="hc-short">Call</span><span class="hc-num">(704) 207-4323</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO. All four photos are the owner's own, from their Google Business Profile. -->
+  <section class="hero">
+    <div class="hero-pics" aria-hidden="true">
+      <div class="hero-clip">
+        <img class="on" src="assets/crew.jpg" alt="" width="825" height="1100" fetchpriority="high">
+        <img data-src="assets/hoist.jpg" alt="" width="825" height="1100">
+        <img data-src="assets/compressor.jpg" alt="" width="825" height="1100">
+        <img data-src="assets/intake.jpg" alt="" width="825" height="1100">
+      </div>
+      <svg class="hero-edge" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M100 0L0 100" vector-effect="non-scaling-stroke"/></svg>
+    </div>
+    <div class="wrap hero-in">
+      <h1>
+        <span class="hero-q" aria-hidden="true"><span>Car trouble?</span></span>
+        <span class="sr-only">Car trouble? </span>
+        <span class="hero-main">We come <br>to you.</span>
+      </h1>
+      <p class="hero-sub">Mobile mechanic for Charlotte, Monroe and nearby. We work on your car where it's parked: home, work or roadside.</p>
+      <div class="cta hero-cta" id="hero-cta">
+        <a class="btn btn-call" href="tel:+17042074323">
+          <svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>
+          Call now <span class="btn-num">(704) 207-4323</span>
+        </a>
+        <a class="btn btn-wa" href="https://wa.me/17042074323?text=Hi%20Charlotte%20Mobile%20Mechanics%2C%20I%20need%20help%20with%20my%20car." target="_blank" rel="noopener">
+          <svg class="ico ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>
+          Text us on WhatsApp
+        </a>
+      </div>
+      <div class="hero-meta">
+        <a class="rating" href="https://www.google.com/maps?cid=17140341885822275859" target="_blank" rel="noopener" aria-label="Rated 4.6 out of 5 from 48 reviews on Google. Open our Google profile.">
+          <span class="rating-n" aria-hidden="true">4.6</span>
+          <span class="stars" aria-hidden="true"></span>
+          <span class="rating-t" aria-hidden="true">48 reviews on Google</span>
+        </a>
+        <span class="status" data-open hidden></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR. Sources: Google profile (rating, hours, cards), their logo (tagline), Yelp (area), BBB (2010). CONFIRM "Since 2010" WITH OWNER: it comes from their BBB profile only. -->
+  <div class="ticker" id="ticker">
+    <div class="ticker-track">
+      <ul class="ticker-group">
+        <li><a href="https://www.google.com/maps?cid=17140341885822275859" target="_blank" rel="noopener">4.6 ★ on Google from 48 reviews</a></li>
+        <li>Home, work or roadside</li>
+        <li>On site. Fast. Reliable.</li>
+        <li>Since 2010</li>
+        <li>Credit cards accepted</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="sec" id="services">
+    <div class="wrap">
+      <h2 class="h2">What's your car telling you?</h2>
+      <p class="lede">Tap the light that looks familiar.</p>
+
+      <!-- CONFIRM SERVICES WITH OWNER -->
+      <!-- Every service here is on their own Yelp listing. To edit: change a button label below and its entry in LAMPS in the script. No prices, warranties or turnaround times until confirmed. -->
+      <div class="dash" id="dash" data-reveal>
+        <div class="lamps" role="group" aria-label="Pick what your car is doing">
+          <button class="lamp" type="button" data-k="engine" aria-pressed="true"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M18 10h10M23 10v5M10 19h4l3-4h12l3 4h5v4h3v-3h3v12h-3v-3h-3v5h-9l-3 3h-8l-4-4h-3v-5H7v4H4V20h3v4h3z"/></svg>Check engine</button>
+          <button class="lamp" type="button" data-k="start" aria-pressed="false"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 16h36v22H6zM12 16v-5h7v5M29 16v-5h7v5M12 27h7M29 27h7M32.5 23.5v7"/></svg>Won't start</button>
+          <button class="lamp" type="button" data-k="oil" aria-pressed="false"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 21h9l4-4h11v6l12-4-8 15H12v-6H5zM43 27c1.6 2.2 2.4 3.6 2.4 4.6a2.4 2.4 0 0 1-4.8 0c0-1 .8-2.4 2.4-4.6z"/></svg>Oil light</button>
+          <button class="lamp" type="button" data-k="tire" aria-pressed="false"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 38C8 33 7 27 7 22c0-6 4-11 9-11h16c5 0 9 5 9 11 0 5-1 11-6 16M11 42h26M24 17v11M24 33.5v.5"/></svg>Tire pressure</button>
+          <button class="lamp" type="button" data-k="ac" aria-pressed="false"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6v36M8.4 15l31.2 18M39.6 15L8.4 33M19.5 9.5l4.5 4.5 4.5-4.5M19.5 38.5l4.5-4.5 4.5 4.5"/></svg>A/C or heat</button>
+          <button class="lamp" type="button" data-k="noise" aria-pressed="false"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 19h7l9-8v26l-9-8H8zM31 18a8.5 8.5 0 0 1 0 12M36 13a15.5 15.5 0 0 1 0 22"/></svg>Strange noise</button>
+          <button class="lamp" type="button" data-k="shake" aria-pressed="false"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><circle cx="24" cy="24" r="4"/><path d="M7.5 21h12.8M27.7 21h12.8M24 28v13"/></svg>Shaking</button>
+          <button class="lamp" type="button" data-k="trans" aria-pressed="false"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 13v22M24 13v22M36 13v11H12"/><circle cx="12" cy="10" r="3"/><circle cx="24" cy="10" r="3"/><circle cx="36" cy="10" r="3"/><circle cx="12" cy="38" r="3"/><circle cx="24" cy="38" r="3"/></svg>Transmission</button>
+        </div>
+        <div class="read" id="read">
+          <h3 id="read-t">Check engine light diagnosis</h3>
+          <p id="read-p">We track down what set the light off, right where the car sits.</p>
+          <div class="cta">
+            <a class="btn btn-wa" id="read-wa" href="https://wa.me/17042074323?text=Hi%20Charlotte%20Mobile%20Mechanics%2C%20my%20check%20engine%20light%20is%20on.%20My%20vehicle%20is%20a%20" target="_blank" rel="noopener"><svg class="ico ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Text us about this</a>
+            <button class="btn btn-line" id="read-add" type="button">Add to my quote</button>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="more-t">Also on the list</h3>
+      <ul class="more">
+        <li>Engine repair</li>
+        <li>Exhaust repair</li>
+        <li>Steering and suspension</li>
+        <li>Wheel alignment</li>
+        <li>Light repair</li>
+        <li>Oil changes</li>
+        <li>Routine maintenance</li>
+        <li>Pre-purchase inspections</li>
+        <li>Car inspections</li>
+      </ul>
+
+      <div class="after">
+        <p class="after-t">Not sure what it is? Text a photo, or a video of the noise.</p>
+        <div class="cta">
+          <a class="btn btn-call" href="tel:+17042074323"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Call now</a>
+          <a class="btn btn-wa" href="https://wa.me/17042074323?text=Hi%20Charlotte%20Mobile%20Mechanics%2C%20I%27m%20not%20sure%20what%27s%20wrong%20with%20my%20car.%20Here%27s%20what%20it%27s%20doing%3A%20" target="_blank" rel="noopener"><svg class="ico ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Text us on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY MOBILE + HOW IT WORKS -->
+  <section class="sec how" id="how">
+    <div class="wrap">
+      <div class="why">
+        <div>
+          <h2 class="h2">The shop comes to your car.</h2>
+          <ul class="cross" data-reveal>
+            <li><span class="x" aria-hidden="true">Tow truck</span><span class="sr-only">No tow truck.</span></li>
+            <li><span class="x" aria-hidden="true">Waiting room</span><span class="sr-only">No waiting room.</span></li>
+            <li><span class="keep">Your driveway</span></li>
+          </ul>
+          <p class="lede">We drive to the car, so it doesn't need a ride to a shop and you don't lose your day in a lobby.</p>
+        </div>
+        <figure class="why-pic">
+          <img loading="lazy" src="assets/hoist.jpg" width="825" height="1100" alt="Two people working on a pickup's engine with a hoist, under a canopy outdoors.">
+        </figure>
+      </div>
+      <ol class="route" data-reveal>
+        <li>
+          <h3>Call or text</h3>
+          <p>Phone, WhatsApp or the form below. Say what the car is doing.</p>
+        </li>
+        <li>
+          <h3>We drive to you</h3>
+          <p>Home, work or roadside. Send the address or drop a pin.</p>
+        </li>
+        <li>
+          <h3>Repaired on site</h3>
+          <p>The work happens where the car is. No tow, no drop-off.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- OUR WORK. Owner's own photos from their Google Business Profile. Captions describe what is visible: CONFIRM CAPTIONS WITH OWNER. -->
+  <section class="sec work" id="work">
+    <div class="wrap">
+      <h2 class="h2">No stock photos. This is our work.</h2>
+      <p class="lede">Tap a photo to see it bigger.</p>
+    </div>
+    <div class="reel" id="reel">
+      <button class="shot" type="button" data-f="crew"><img loading="lazy" src="assets/t-crew.jpg" width="360" height="480" alt="Two people at the front of a pickup with its engine on a hoist."><span>Engine job on a pickup</span></button>
+      <button class="shot" type="button" data-f="head"><img loading="lazy" src="assets/t-head.jpg" width="480" height="360" alt="Close-up of a cylinder head with the camshaft exposed."><span>Cylinder head and camshaft</span></button>
+      <button class="shot" type="button" data-f="compressor"><img loading="lazy" src="assets/t-compressor.jpg" width="360" height="480" alt="A new A/C compressor next to a worn one on a tarp."><span>Old A/C compressor, new one</span></button>
+      <button class="shot" type="button" data-f="brake"><img loading="lazy" src="assets/t-brake.jpg" width="360" height="480" alt="A brake rotor with a red caliper."><span>Brake rotor and caliper</span></button>
+      <button class="shot" type="button" data-f="timing"><img loading="lazy" src="assets/t-timing.jpg" width="480" height="360" alt="Timing gear on the front of an engine block."><span>Timing gear on an engine block</span></button>
+      <button class="shot" type="button" data-f="hoist"><img loading="lazy" src="assets/t-hoist.jpg" width="360" height="480" alt="An engine being lifted out of a pickup under a canopy."><span>Lifting an engine, on site</span></button>
+      <button class="shot" type="button" data-f="intake"><img loading="lazy" src="assets/t-intake.jpg" width="360" height="480" alt="An engine with the intake manifold removed."><span>Intake manifold off</span></button>
+      <button class="shot" type="button" data-f="front"><img loading="lazy" src="assets/t-front.jpg" width="360" height="480" alt="A sedan with the front bumper removed."><span>Front end apart</span></button>
+      <button class="shot" type="button" data-f="belt"><img loading="lazy" src="assets/t-belt.jpg" width="360" height="480" alt="Hoses and pulleys deep in an engine bay."><span>Deep in the engine bay</span></button>
+      <button class="shot" type="button" data-f="hood"><img loading="lazy" src="assets/t-hood.jpg" width="360" height="480" alt="A sedan with the hood open and a headlight loosened."><span>Headlight and fender work</span></button>
+    </div>
+  </section>
+
+  <!-- REVIEWS. Numbers and topics are from their Google profile, December 2026. The one quote is a real Google review: GET THE OWNER'S OK before launch. Do not write or edit testimonials. -->
+  <section class="sec" id="reviews">
+    <div class="wrap rev" data-reveal>
+      <p class="rev-n" aria-hidden="true" data-count="4.6">4.6</p>
+      <div>
+        <span class="stars" aria-hidden="true"></span>
+        <h2 class="h2">The reviews call him Al.</h2>
+        <p class="rev-sub">Rated 4.6 out of 5 from 48 Google reviews.</p>
+        <div class="meter" aria-hidden="true"><i></i></div>
+        <p class="meter-t">43 of the 48 are five-star.</p>
+        <blockquote class="said">
+          <p>“Al showed up this morning and had it back in shape in 2-3 hours.”</p>
+          <footer>Google review, November 2026</footer>
+        </blockquote>
+        <ul class="topics" aria-label="What reviewers mention most, according to Google">
+          <li style="--n:0">Reliable <b>6</b></li>
+          <li style="--n:1">Cost <b>5</b></li>
+          <li style="--n:2">Kind staff <b>3</b></li>
+          <li style="--n:3">Customer care <b>3</b></li>
+          <li style="--n:4">Mobile mechanic <b>3</b></li>
+          <li style="--n:5">Same day fix <b>2</b></li>
+          <li style="--n:6">Accurate diagnosis <b>2</b></li>
+          <li style="--n:7">Affordability <b>2</b></li>
+          <li style="--n:8">Timely manner <b>2</b></li>
+          <li style="--n:9">Respectful <b>2</b></li>
+        </ul>
+        <p class="rev-note">Topics are the ones Google pulls from the reviews, with how many mention each. December 2026.</p>
+        <div class="cta">
+          <a class="btn btn-wa" href="https://www.google.com/maps?cid=17140341885822275859" target="_blank" rel="noopener">Read all 48 on Google</a>
+          <a class="btn btn-call" href="tel:+17042074323"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Call now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREA + HOURS. Area wording is from their Yelp listing, hours and cards from their Google profile. Yelp shows 6 AM to 9 PM instead: CONFIRM HOURS WITH OWNER. Add confirmed towns here. -->
+  <section class="area" id="area">
+    <div class="wrap area-in">
+      <div>
+        <h2 class="area-h"><span>We drive to</span> Charlotte &amp; Monroe</h2>
+        <p class="area-p">Mecklenburg, Union and the counties around them. Not sure we reach you? Send us where the car is.</p>
+        <a class="btn btn-dark" href="https://wa.me/17042074323?text=Hi%20Charlotte%20Mobile%20Mechanics%2C%20do%20you%20come%20to%20my%20area%3F%20My%20car%20is%20at%20" target="_blank" rel="noopener">
+          <svg class="ico ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Ask if we come to you
+        </a>
+      </div>
+      <div class="hours">
+        <h3>Hours</h3>
+        <p class="status" data-open hidden></p>
+        <dl>
+          <div><dt>Monday to Saturday</dt><dd>8 AM to 9 PM</dd></div>
+          <div><dt>Sunday</dt><dd>8 AM to 6 PM</dd></div>
+        </dl>
+        <p class="hours-p">Credit cards accepted.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="sec light" id="contact">
+    <div class="wrap">
+      <h2 class="h2">Get a quote by text</h2>
+      <p class="lede">Fill this in and the message writes itself. You just hit send.</p>
+      <form class="quote" id="quote" action="https://wa.me/17042074323" target="_blank" novalidate>
+        <div class="fields">
+          <div class="f">
+            <label for="q-name">Name</label>
+            <input id="q-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+            <p class="err" id="e-name" hidden>Enter your name so we know who to ask for.</p>
+          </div>
+          <div class="f">
+            <label for="q-phone">Phone</label>
+            <input id="q-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="e-phone">
+            <p class="err" id="e-phone" hidden>Enter a phone number with area code, like 704 555 0123.</p>
+          </div>
+          <div class="f wide">
+            <label for="q-vehicle">Vehicle <span>(optional)</span></label>
+            <input id="q-vehicle" name="vehicle" type="text" placeholder="Year, make and model">
+          </div>
+          <fieldset class="f wide">
+            <legend>What's it doing? <span>(pick any)</span></legend>
+            <div class="chips">
+              <label><input type="checkbox" name="sym" data-k="engine" value="Check engine light"><span>Check engine light</span></label>
+              <label><input type="checkbox" name="sym" data-k="start" value="Won't start"><span>Won't start</span></label>
+              <label><input type="checkbox" name="sym" data-k="oil" value="Oil light"><span>Oil light</span></label>
+              <label><input type="checkbox" name="sym" data-k="tire" value="Tire pressure light"><span>Tire pressure light</span></label>
+              <label><input type="checkbox" name="sym" data-k="ac" value="A/C or heat"><span>A/C or heat</span></label>
+              <label><input type="checkbox" name="sym" data-k="noise" value="Strange noise"><span>Strange noise</span></label>
+              <label><input type="checkbox" name="sym" data-k="shake" value="Shaking"><span>Shaking</span></label>
+              <label><input type="checkbox" name="sym" data-k="trans" value="Transmission"><span>Transmission</span></label>
+            </div>
+          </fieldset>
+          <div class="f wide">
+            <label for="q-issue">Anything else? <span>(optional)</span></label>
+            <textarea id="q-issue" name="issue" placeholder="Example: it clicks but won't crank"></textarea>
+          </div>
+          <div class="f wide">
+            <label for="q-location">Where's the car? <span>(optional)</span></label>
+            <input id="q-location" name="location" type="text" autocomplete="street-address" placeholder="Street, town or ZIP">
+            <button class="geo" id="geo" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span id="geo-t">Use my location</span></button>
+            <p class="geo-msg" id="geo-msg" role="status"></p>
+          </div>
+        </div>
+
+        <aside class="prev" aria-label="Preview of your message">
+          <div class="prev-head">
+            <img src="assets/icon-48.png" width="48" height="48" alt="">
+            <div><b>Charlotte Mobile Mechanics</b><span class="status" data-open hidden></span></div>
+          </div>
+          <p class="bubble" id="bubble">Hi Charlotte Mobile Mechanics, I'd like a quote.
+Name: …
+Phone: …</p>
+          <p class="prev-note">Your message, as it will arrive. Nothing is sent until you press send in your messaging app.</p>
+        </aside>
+
+        <div class="send">
+          <button class="btn btn-green" type="submit" name="via" value="wa"><svg class="ico ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Send on WhatsApp</button>
+          <!-- Shown on phones only. CONFIRM WITH OWNER that (704) 207-4323 receives regular text messages. -->
+          <button class="btn btn-dark sms" type="submit" name="via" value="sms">Send as a text message</button>
+          <p class="form-ok" id="quote-ok" role="status" hidden>Your message is ready in the app. Press send there and we'll take it from here. <a id="quote-link" href="https://wa.me/17042074323" target="_blank" rel="noopener">Didn't open? Tap here.</a></p>
+          <a class="or-call" href="tel:+17042074323">Or call (704) 207-4323</a>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER. No email, street address or social links until confirmed. -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-about">
+        <img class="foot-logo" loading="lazy" src="assets/logo.png" width="250" height="250" alt="Charlotte Mobile Mechanics">
+        <p>Mobile auto repair for Charlotte, Monroe and nearby.</p>
+        <a class="foot-tel" href="tel:+17042074323">(704) 207-4323</a>
+        <p>Mon to Sat 8 AM to 9 PM. Sun 8 AM to 6 PM.</p>
+      </div>
+      <nav class="foot-nav" aria-label="Footer">
+        <a href="#services">Services</a>
+        <a href="#how">How it works</a>
+        <a href="#work">Our work</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#area">Area and hours</a>
+        <a href="#contact">Get a quote</a>
+      </nav>
+      <div class="cta">
+        <a class="btn btn-call" href="tel:+17042074323"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Call now</a>
+        <a class="btn btn-wa" href="https://wa.me/17042074323?text=Hi%20Charlotte%20Mobile%20Mechanics%2C%20I%20need%20help%20with%20my%20car." target="_blank" rel="noopener"><svg class="ico ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Text us on WhatsApp</a>
+      </div>
+    </div>
+    <p class="copy">&copy; <span id="yr">2026</span> Charlotte Mobile Mechanics. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Photo viewer -->
+<dialog id="lb" aria-label="Photo">
+  <img class="lb-img" id="lb-img" alt="">
+  <div class="lb-bar">
+    <button class="lb-b" id="lb-prev" type="button" aria-label="Previous photo">&lsaquo;</button>
+    <p id="lb-cap"></p>
+    <button class="lb-b" id="lb-next" type="button" aria-label="Next photo">&rsaquo;</button>
+    <button class="lb-b" id="lb-x" type="button" aria-label="Close">&times;</button>
+  </div>
+</dialog>
+
+<!-- Sticky bar: mobile only, appears once the hero buttons scroll out of view -->
+<div class="bar" id="bar">
+  <a class="bar-call" href="tel:+17042074323"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Call now</a>
+  <a class="bar-wa" id="bar-wa" href="https://wa.me/17042074323?text=Hi%20Charlotte%20Mobile%20Mechanics%2C%20I%20need%20help%20with%20my%20car." target="_blank" rel="noopener"><svg class="ico ico-wa" aria-hidden="true"><use href="#i-wa"/></svg><span id="bar-t">WhatsApp</span></a>
+</div>
+
+<!-- Floating WhatsApp pill: desktop only -->
+<a class="fab" id="fab" href="https://wa.me/17042074323?text=Hi%20Charlotte%20Mobile%20Mechanics%2C%20I%20need%20help%20with%20my%20car." target="_blank" rel="noopener" aria-label="Text Charlotte Mobile Mechanics on WhatsApp"><span class="fab-t" aria-hidden="true"><span class="fab-in"><img class="fab-av" src="assets/icon-48.png" width="48" height="48" alt=""><span class="fab-tx"><small id="fabs">Message us anytime</small><b id="fabt"></b></span></span></span><span class="fab-c" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+
+<script>
+var WA_NUMBER = '17042074323';
+var HI = 'Hi Charlotte Mobile Mechanics, ';
+
+// Hours from their Google Business Profile (Dec 2026): [opens, closes] on a 24h clock, Charlotte time.
+var HOURS = { Sun: [8, 18], Mon: [8, 21], Tue: [8, 21], Wed: [8, 21], Thu: [8, 21], Fri: [8, 21], Sat: [8, 21] };
+
+// Each dashboard light: [service title, one line of copy, how the WhatsApp message starts].
+var LAMPS = {
+  engine: ['Check engine light diagnosis', 'We track down what set the light off, right where the car sits.', 'my check engine light is on'],
+  start: ['No-start diagnosis', 'Clicks, cranks or does nothing? We come to the car and find out why.', "my car won't start"],
+  oil: ['Oil light diagnosis and oil changes', 'Low pressure or just due for a change. Either way it happens in your driveway.', 'my oil light is on'],
+  tire: ['Tire pressure sensor diagnosis and repair', 'Light still on after you filled the tires? We test the sensors and fix what failed.', 'my tire pressure light stays on'],
+  ac: ['A/C and heating repair', 'Blowing warm in July or cold in January? We work on the system on site.', "my A/C or heat isn't working"],
+  noise: ['Noise diagnosis', "Squeal, clunk, grind or rattle. Tell us when it happens and we'll chase it down.", 'my car is making a strange noise'],
+  shake: ['Vibration, steering and suspension', 'Shakes at speed or pulls to one side? We check steering, suspension and alignment.', 'my car shakes or pulls to one side'],
+  trans: ['Transmission repair and leak inspection', "Slipping, hard shifts or drips on the driveway. We inspect it where it's parked.", 'I have a transmission problem']
+};
+
+function waUrl(text) { return 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text); }
+// "?&body=" is the form both iOS and Android accept.
+function smsUrl(text) { return 'sms:+' + WA_NUMBER + '?&body=' + encodeURIComponent(text); }
+
+// Builds the message from the quote form. Empty optional fields are left out.
+function quoteMessage(d) {
+  var lines = [HI + "I'd like a quote.", 'Name: ' + d.name, 'Phone: ' + d.phone];
+  if (d.vehicle) lines.push('Vehicle: ' + d.vehicle);
+  if (d.symptoms && d.symptoms.length) lines.push('Problem: ' + d.symptoms.join(', '));
+  if (d.issue) lines.push('Details: ' + d.issue);
+  if (d.location) lines.push('Location: ' + d.location);
+  if (d.pin) lines.push('Map pin: https://maps.google.com/?q=' + d.pin);
+  return lines.join('\n');
+}
+
+function validPhone(v) {
+  var n = v.replace(/\D/g, '').length;
+  return n >= 10 && n <= 15;
+}
+
+// Open or closed right now in Charlotte, whatever the visitor's own time zone is.
+function openState(date) {
+  var p = {};
+  new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', weekday: 'short', hour: 'numeric', hourCycle: 'h23' })
+    .formatToParts(date).forEach(function (x) { p[x.type] = x.value; });
+  var D = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], h = +p.hour, t = HOURS[p.weekday];
+  var ap = function (x) { return (x > 12 ? x - 12 : x) + (x >= 12 ? ' PM' : ' AM'); };
+  if (h >= t[0] && h < t[1]) return { open: true, text: 'Open now, until ' + ap(t[1]) };
+  if (h < t[0]) return { open: false, text: 'Opens today at ' + ap(t[0]) };
+  return { open: false, text: 'Opens tomorrow at ' + ap(HOURS[D[(D.indexOf(p.weekday) + 1) % 7]][0]) };
+}
+
+(function () {
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var replay = function (el, cls) { el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); };
+  $('#yr').textContent = new Date().getFullYear();
+
+  var now = openState(new Date());
+  $$('[data-open]').forEach(function (el) { el.textContent = now.text; el.classList.toggle('is-open', now.open); el.hidden = false; });
+  if (now.open) $('#fabs').textContent = 'Open now on WhatsApp';
+
+  /* ---- Quote form: live preview, map pin, WhatsApp or SMS ---- */
+  var form = $('#quote'), bubble = $('#bubble'), pin = '';
+  function read() {
+    var d = { pin: pin, symptoms: $$('input[name=sym]:checked', form).map(function (i) { return i.value; }) };
+    ['name', 'phone', 'vehicle', 'issue', 'location'].forEach(function (k) { d[k] = form.elements[k].value.trim(); });
+    return d;
+  }
+  function preview() {
+    var d = read();
+    d.name = d.name || '…'; d.phone = d.phone || '…';
+    bubble.textContent = quoteMessage(d);
+    replay(bubble, 'tick');
+  }
+  form.addEventListener('input', preview);
+  preview();
+
+  function check(id, ok) {
+    var input = $('#q-' + id);
+    input.setAttribute('aria-invalid', ok ? 'false' : 'true');
+    $('#e-' + id).hidden = ok;
+    return ok ? null : input;
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var d = read();
+    var bad = [check('name', d.name.length >= 2), check('phone', validPhone(d.phone))].filter(Boolean);
+    if (bad.length) { bad[0].focus(); return; }
+    var msg = quoteMessage(d), sms = e.submitter && e.submitter.value === 'sms';
+    $('#quote-link').href = sms ? smsUrl(msg) : waUrl(msg);
+    $('#quote-ok').hidden = false;
+    if (sms) { location.href = smsUrl(msg); return; }
+    var w = window.open(waUrl(msg), '_blank');
+    if (w) w.opener = null; else location.href = waUrl(msg);
+  });
+  ['name', 'phone'].forEach(function (k) {
+    form.elements[k].addEventListener('input', function () {
+      if (this.getAttribute('aria-invalid') === 'true') check(k, k === 'name' ? this.value.trim().length >= 2 : validPhone(this.value));
+    });
+  });
+
+  var geo = $('#geo'), geoT = $('#geo-t'), geoMsg = $('#geo-msg');
+  if (!navigator.geolocation) geo.hidden = true;
+  geo.addEventListener('click', function () {
+    if (pin) { pin = ''; geo.setAttribute('aria-pressed', 'false'); geoT.textContent = 'Use my location'; geoMsg.textContent = ''; preview(); return; }
+    geoMsg.textContent = 'Finding you…';
+    navigator.geolocation.getCurrentPosition(function (p) {
+      pin = p.coords.latitude.toFixed(5) + ',' + p.coords.longitude.toFixed(5);
+      geo.setAttribute('aria-pressed', 'true'); geoT.textContent = 'Pin added';
+      geoMsg.textContent = 'A map pin goes in your message. Tap again to remove it.';
+      preview();
+    }, function () { geoMsg.textContent = "Couldn't get your location. Type the address instead."; }, { timeout: 10000 });
+  });
+
+  /* ---- Dashboard lights ---- */
+  var dash = $('#dash'), lamps = $$('.lamp', dash), readout = $('#read'), cur = 'engine', scan = 0;
+  function pick(k) {
+    cur = k;
+    lamps.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.k === k); });
+    $('#read-t').textContent = LAMPS[k][0];
+    $('#read-p').textContent = LAMPS[k][1];
+    $('#read-wa').href = waUrl(HI + LAMPS[k][2] + '. My vehicle is a ');
+    replay(readout, 'tick');
+  }
+  // The lights cycle by themselves until the visitor touches the panel.
+  function stopScan() { clearInterval(scan); scan = 0; readout.setAttribute('aria-live', 'polite'); }
+  dash.addEventListener('pointerdown', stopScan);
+  dash.addEventListener('focusin', stopScan);
+  lamps.forEach(function (b) { b.addEventListener('click', function () { pick(b.dataset.k); }); });
+  $('#read-add').addEventListener('click', function () {
+    $('input[data-k="' + cur + '"]', form).checked = true;
+    preview();
+    $('#contact').scrollIntoView();
+    form.elements.name.focus({ preventScroll: true });
+  });
+
+  /* ---- Reveals: bulb check, strike-throughs, route, review numbers ---- */
+  function countUp(el) {
+    var to = +el.dataset.count, dec = (el.dataset.count.split('.')[1] || '').length, t0 = 0;
+    requestAnimationFrame(function step(t) {
+      t0 = t0 || t;
+      var p = Math.min((t - t0) / 1100, 1);
+      el.textContent = (to * (1 - Math.pow(1 - p, 3))).toFixed(dec);
+      if (p < 1) requestAnimationFrame(step);
+    });
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (!en.isIntersecting) return;
+      en.target.classList.add('on'); io.unobserve(en.target);
+      if (reduce) return;
+      $$('[data-count]', en.target).forEach(countUp);
+      if (en.target === dash) scan = setInterval(function () {
+        var keys = Object.keys(LAMPS);
+        pick(keys[(keys.indexOf(cur) + 1) % keys.length]);
+      }, 2600);
+    });
+  }, { threshold: 0.25 });
+  $$('[data-reveal]').forEach(function (el) { io.observe(el); });
+
+  /* ---- Photo strip + viewer ---- */
+  var reel = $('#reel'), shots = $$('.shot', reel), lb = $('#lb'), at = 0;
+  shots.forEach(function (s, n) { s.dataset.i = n; });
+  function show(n) {
+    at = (n + shots.length) % shots.length;
+    var cap = $('span', shots[at]).textContent;
+    $('#lb-img').src = 'assets/' + shots[at].dataset.f + '.jpg';
+    $('#lb-img').alt = $('img', shots[at]).alt;
+    $('#lb-cap').textContent = cap;
+    if (!lb.open) lb.showModal();
+  }
+  reel.addEventListener('click', function (e) { var s = e.target.closest('.shot'); if (s) show(+s.dataset.i); });
+  $('#lb-prev').addEventListener('click', function () { show(at - 1); });
+  $('#lb-next').addEventListener('click', function () { show(at + 1); });
+  $('#lb-x').addEventListener('click', function () { lb.close(); });
+  lb.addEventListener('click', function (e) { if (e.target === lb) lb.close(); });
+  lb.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') show(at - 1); if (e.key === 'ArrowRight') show(at + 1); });
+
+  /* ---- Sticky bar + floating pill follow the section on screen ---- */
+  var bar = $('#bar'), barWa = $('#bar-wa'), barT = $('#bar-t'), fab = $('#fab'), fabt = $('#fabt');
+  // [pill line, how the message continues, short label for the mobile bar]
+  var SAY = {
+    top: ['Car trouble? Text us', 'I need help with my car.', 'WhatsApp'],
+    services: ["Tell us what it's doing", "here's what my car is doing: ", 'Ask about it'],
+    how: ['Send us the address', 'can you come to this address? ', 'Send address'],
+    work: ['Text a photo of yours', 'can I send you a photo of the problem?', 'Text a photo'],
+    reviews: ['Ask us anything', 'I have a question about my car.', 'Ask us'],
+    area: ['Do we come to you?', 'do you come to my area? My car is at ', 'Do you come?'],
+    contact: ['Or just text us', 'I need help with my car.', 'WhatsApp']
+  };
+  var here = 'top', heroVis = true, formVis = false, armed = false, over = false, idle = 0, shut = 0, typed = 0;
+  function closeFab() { clearTimeout(shut); clearTimeout(typed); fab.classList.remove('open'); }
+  function fabSet() { var on = armed && !heroVis && !formVis; fab.classList.toggle('on', on); if (!on) closeFab(); }
+  function again(ms) { clearTimeout(idle); idle = setTimeout(talk, ms); }
+  function talk(stay) {
+    if (!fab.classList.contains('on') || document.hidden) return;
+    clearTimeout(typed); clearTimeout(shut); fab.classList.add('open');
+    var put = function () { var s = document.createElement('span'); s.textContent = SAY[here][0]; fabt.replaceChildren(s); };
+    if (reduce) put(); else { fabt.innerHTML = '<i></i><i></i><i></i>'; typed = setTimeout(put, 900); }
+    if (stay !== true) shut = setTimeout(function () { if (!over) closeFab(); again(13000); }, 6500);
+  }
+  new IntersectionObserver(function (entries) {
+    heroVis = entries[0].isIntersecting;
+    bar.classList.toggle('show', !heroVis);
+    fabSet();
+  }).observe($('#hero-cta'));
+  new IntersectionObserver(function (entries) { formVis = entries[0].isIntersecting; fabSet(); }).observe(form);
+  var spot = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (!en.isIntersecting || en.target.dataset.say === here) return;
+      here = en.target.dataset.say;
+      fab.href = barWa.href = waUrl(HI + SAY[here][1]);
+      barT.textContent = SAY[here][2]; replay(barT, 'swap');
+    });
+  }, { rootMargin: '-48% 0px -48% 0px' });
+  Object.keys(SAY).forEach(function (id) { var el = id === 'top' ? $('.hero') : $('#' + id); el.dataset.say = id; spot.observe(el); });
+  addEventListener('scroll', function () { if (!over) closeFab(); again(1300); }, { passive: true });
+  fab.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') { over = true; talk(true); } });
+  fab.addEventListener('pointerleave', function () { over = false; clearTimeout(shut); shut = setTimeout(closeFab, 900); again(13000); });
+  fab.addEventListener('focus', function () { if (fab.matches(':focus-visible')) talk(true); });
+  fab.addEventListener('blur', closeFab);
+  setTimeout(function () { armed = true; fabSet(); again(1400); }, 1000);
+
+  if (reduce) return;
+
+  /* ---- Hero: question and photo change together ---- */
+  var slides = $$('.hero-clip img'), q = $('.hero-q span'), i = 0;
+  var asks = ['Car trouble?', "Won't start?", 'A/C blowing hot?', 'Check engine light?'];
+  addEventListener('load', function () { slides.forEach(function (s) { if (s.dataset.src) s.src = s.dataset.src; }); });
+  setInterval(function () {
+    var n = (i + 1) % asks.length;
+    if (!slides[n].naturalWidth) return; // next photo not loaded yet: try again on the next beat
+    slides[i].classList.remove('on'); slides[n].classList.add('on'); i = n;
+    q.textContent = asks[i]; replay(q, 'swap');
+  }, 4200);
+
+  /* ---- Trust ticker: clone the items until the strip can loop seamlessly ---- */
+  var ticker = $('#ticker'), track = ticker.firstElementChild, group = track.firstElementChild;
+  ticker.classList.add('run');
+  var w = group.offsetWidth, copies = Math.ceil(innerWidth / w) + 2;
+  for (var n = copies; n > 0; n--) {
+    var c = group.cloneNode(true);
+    c.setAttribute('aria-hidden', 'true');
+    $$('a', c).forEach(function (a) { a.tabIndex = -1; });
+    track.appendChild(c);
+  }
+  // Loop distance is one group's share of the track, so it stays seamless after the web font loads.
+  ticker.style.setProperty('--w', (100 / (copies + 1)) + '%');
+  ticker.style.setProperty('--d', Math.round(w / 55) + 's');
+
+  /* ---- Photo strip drifts while it is on screen; touching or hovering it hands control to the visitor ---- */
+  shots.forEach(function (s) {
+    var c = s.cloneNode(true);
+    c.setAttribute('aria-hidden', 'true'); c.tabIndex = -1;
+    reel.appendChild(c);
+  });
+  var x = 0, last = 0, hold = false, seen = false, back = 0;
+  var release = function (ms) { clearTimeout(back); back = setTimeout(function () { x = reel.scrollLeft; hold = false; }, ms); };
+  var grab = function () { clearTimeout(back); hold = true; };
+  new IntersectionObserver(function (entries) { seen = entries[0].isIntersecting; }).observe(reel);
+  reel.addEventListener('pointerdown', grab);
+  reel.addEventListener('pointerup', function () { release(1800); });
+  reel.addEventListener('pointercancel', function () { release(1800); });
+  reel.addEventListener('mouseenter', grab);
+  reel.addEventListener('mouseleave', function () { release(0); });
+  reel.addEventListener('focusin', grab);
+  reel.addEventListener('focusout', function () { release(0); });
+  requestAnimationFrame(function roll(t) {
+    if (seen && !hold && !lb.open) {
+      var half = reel.scrollWidth / 2;
+      x += Math.min(t - last, 50) * 0.04; if (x >= half) x -= half; // 40px a second on any refresh rate
+      reel.scrollLeft = x;
+    }
+    last = t;
+    requestAnimationFrame(roll);
+  });
+})();
+
+// Self-check: open the page with ?selftest and read the console.
+if (location.search.indexOf('selftest') > -1) {
+  var u = waUrl(quoteMessage({ name: 'Ana', phone: '704 555 0123', vehicle: '2015 Honda Civic', symptoms: ["Won't start", 'Oil light'], issue: 'Clicks & smells', location: '', pin: '35.2,-80.8' }));
+  var body = decodeURIComponent(u.split('?text=')[1]);
+  console.assert(u.indexOf('https://wa.me/17042074323?text=') === 0, 'wa url prefix');
+  console.assert(body.indexOf("Problem: Won't start, Oil light\nDetails: Clicks & smells\nMap pin: https://maps.google.com/?q=35.2,-80.8") > -1 && body.indexOf('Location') === -1, 'quote body');
+  console.assert(smsUrl('a b').indexOf('sms:+17042074323?&body=a%20b') === 0, 'sms url');
+  console.assert(validPhone('(704) 555-0123') && !validPhone('555-0123'), 'phone validation');
+  console.assert(openState(new Date('2026-12-25T15:00:00Z')).text === 'Open now, until 9 PM', 'open on a Friday at 10 AM');
+  console.assert(openState(new Date('2026-12-27T23:30:00Z')).text === 'Opens tomorrow at 8 AM', 'closed on a Sunday at 6:30 PM');
+  console.assert(openState(new Date('2026-12-26T11:00:00Z')).text === 'Opens today at 8 AM', 'closed on a Saturday at 6 AM');
+  console.log('selftest finished');
+}
+</script>
+</body>
+</html>
